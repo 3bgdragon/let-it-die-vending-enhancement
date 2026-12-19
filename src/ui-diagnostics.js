@@ -8,7 +8,7 @@ function classify(bytes,index,variants=null){
  const v=variants||owned.group('vending','BrgGame.upk',index),digest=sha(bytes);
  if(!v)return {state:'unreviewed'};
  if(v[0].offHash===digest&&bytes.length===v[0].off.length)return {state:'reviewed-stock'};
- if(index===91836){
+ if(owned.isLegacyTick(v)){
   const compat=require('./tick-compat'),state=compat.identify(bytes,v[0].off);
   if(state!==null)return {state:state==='off'?'reviewed-compatible-base':'reviewed-vending-bridge',compatibility:'SkillExchange.Tick/66b852e2',baseFunctionSha256:compat.evidence.foreignSha256};
  }

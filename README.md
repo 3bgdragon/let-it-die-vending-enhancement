@@ -1,6 +1,12 @@
 # LET IT DIE Vending Machine Enhancement
 
-Steam build 27024553 release. See the [build 27024553 validation notes](BUILD-27024553-VALIDATION.md) for the installation path. [Windows ZIP](https://github.com/3bgdragon/let-it-die-vending-enhancement/releases/tag/v1.1.11)
+[Vending Enhancement 1.1.12 Standalone Windows ZIP](https://github.com/3bgdragon/let-it-die-vending-enhancement/releases/download/v1.1.12/let-it-die-vending-enhancement-v1.1.12-windows.zip)
+
+**Steam build 27277371 · Standalone 1.1.12**
+
+Extract the Windows ZIP and run `run-en.bat` for English or `run.bat` for Korean. Use one installation mode for all four mods. [Validation and update instructions](BUILD-27277371-VALIDATION.md)
+
+> [Previous build 27024553](BUILD-27024553-VALIDATION.md)
 
 > Candidate 1.1.10-rc.1: LET IT DIE 5.0.6.0 / Steam build 26639365 support. New Deathroid disassembly behavior is preserved. [Validation and limitations](BUILD-26639365-VALIDATION.md). Live gameplay is not yet verified. Standalone and TFC editions remain separate.
 
@@ -56,7 +62,7 @@ TFC users must create a NEW preparation folder with this version, not reuse an
 old prepared package. [Exact scope and tests](FOREIGN-UI-VALIDATION.md).
 No gameplay settings or DB recipes were changed by this fix.
 
-TFC edition: [separate download](https://github.com/3bgdragon/let-it-die-vending-enhancement/releases/tag/tfc-v1.2.4-rc.1). The repository's `tfc/` is isolated; it is NOT included in the standalone ZIP. Do not mix installation modes.
+TFC edition: [separate download](https://github.com/3bgdragon/let-it-die-vending-enhancement/releases). The repository's `tfc/` is isolated; it is NOT included in the standalone ZIP. Do not mix installation modes.
 
 Previous standalone candidate **1.1.6-rc.1**: validates the actual material catalog before
 skipping reapplication, repairs missing owned rows with a backup, and clearly
